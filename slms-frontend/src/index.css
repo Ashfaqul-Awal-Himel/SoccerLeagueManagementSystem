@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(135deg, #355105, #377fac);
+  color: white;
+  min-height: 100vh;
+  font-family: sans-serif;
+}

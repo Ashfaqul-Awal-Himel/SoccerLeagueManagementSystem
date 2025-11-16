@@ -1,0 +1,45 @@
+.glass-panel {
+backdrop-filter: blur(20px) saturate(180%);
+background: rgba(255, 255, 255, 0.15);
+border-radius: 1.5rem;
+border: 1px solid rgba(255, 255, 255, 0.25);
+box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+padding: 1.5rem;
+}
+
+
+.glass-card {
+backdrop-filter: blur(15px) saturate(160%);
+background: rgba(255, 255, 255, 0.12);
+border-radius: 1.25rem;
+border: 1px solid rgba(255, 255, 255, 0.2);
+padding: 1rem;
+transition: transform 0.2s ease;
+}
+
+
+.glass-card:hover {
+transform: translateY(-4px);
+}
+.glass-btn {
+  backdrop-filter: blur(10px) saturate(180%);
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 20px;
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.glass-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+nav.glass-panel {
+  backdrop-filter: blur(18px) saturate(180%) brightness(1.1);
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
